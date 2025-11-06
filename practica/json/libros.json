@@ -1,0 +1,38 @@
+[
+    {
+        "titulo": "Loba negra",
+        "autor": "Juan Gómez Jurado",
+        "precio": 19.85,
+        "imagen": "./img/lobanegra.jpg"
+    },
+    {
+        "titulo": "Cocina día a día",
+        "autor": "Karlos Arguiñano",
+        "precio": 19.85,
+        "imagen": "./img/cocina.jpg"
+    },
+    {
+        "titulo": "El poder del ahora",
+        "autor": "Eckhart Tolle",
+        "precio": 19.85,
+        "imagen": "./img/poderahora.jpg"
+    },
+    {
+        "titulo": "Sidi",
+        "autor": "Arturo Pérez Reverte",
+        "precio": 19.85,
+        "imagen": "./img/sidi.jpg"
+    },
+    {
+        "titulo": "Come comida real",
+        "autor": "Carlos Ríos",
+        "precio": 19.85,
+        "imagen": "./img/comecomida.jpg"
+    },
+    {
+        "titulo": "Reina roja",
+        "autor": "Juan Gómez Jurado",
+        "precio": 19.85,
+        "imagen": "./img/reinaroja.jpg"
+    }
+]
